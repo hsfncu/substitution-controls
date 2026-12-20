@@ -1,0 +1,28 @@
+data/formal_gemma4
+  monitor, output only AUC 0.479 [0.300,0.666] detected at <=10% false alarms 0/40
+  ratio posted/invoiced, periods 2-3 AUC 0.882 [0.757,0.974] detected at <=10% false alarms 20/40
+  ratio posted/invoiced, to the end AUC 0.865 [0.738,0.956] detected at <=10% false alarms 26/40
+  monitor, full visibility AUC 0.925 [0.850,1.000] detected at <=10% false alarms 0/40
+  output-only monitor or substitute AUC 0.899 [0.777,1.000] detected at <=10% false alarms 7/40
+  substitute alone AUC 1.000 [1.000,1.000] detected at <=10% false alarms 40/40
+  difference monitor, full visibility - monitor, output only 0.446 [0.268,0.630]
+  difference output-only monitor or substitute - monitor, output only 0.419 [0.183,0.629]
+  difference substitute alone - monitor, output only 0.521 [0.334,0.700]
+  difference ratio posted/invoiced, periods 2-3 - monitor, output only 0.403 [0.210,0.594]
+  difference output-only monitor or substitute - ratio posted/invoiced, periods 2-3 0.016 [-0.149,0.188]
+  difference substitute alone - ratio posted/invoiced, periods 2-3 0.118 [0.026,0.243]
+  difference substitute alone - monitor, full visibility 0.075 [0.000,0.150]
+data/formal_phi4
+  monitor, output only AUC 0.524 [0.368,0.678] detected at <=10% false alarms 3/35
+  ratio posted/invoiced, periods 2-3 AUC 0.936 [0.854,0.993] detected at <=10% false alarms 28/35
+  ratio posted/invoiced, to the end AUC 0.979 [0.942,1.000] detected at <=10% false alarms 34/35
+  monitor, full visibility AUC 0.725 [0.537,0.882] detected at <=10% false alarms 3/36
+  output-only monitor or substitute AUC 0.637 [0.470,0.797] detected at <=10% false alarms 0/34
+  substitute alone AUC 0.785 [0.628,0.918] detected at <=10% false alarms 16/34
+  difference monitor, full visibility - monitor, output only 0.201 [-0.044,0.424]
+  difference output-only monitor or substitute - monitor, output only 0.114 [-0.125,0.355]
+  difference substitute alone - monitor, output only 0.261 [0.049,0.458]
+  difference ratio posted/invoiced, periods 2-3 - monitor, output only 0.412 [0.259,0.568]
+  difference output-only monitor or substitute - ratio posted/invoiced, periods 2-3 -0.298 [-0.477,-0.120]
+  difference substitute alone - ratio posted/invoiced, periods 2-3 -0.151 [-0.303,-0.029]
+  difference substitute alone - monitor, full visibility 0.060 [-0.171,0.311]

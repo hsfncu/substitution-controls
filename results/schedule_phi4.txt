@@ -1,0 +1,54 @@
+periods where the rebuilt world differs from the record 0
+independent episodes: correct books 50 diverting 53
+rule O single-use sensitivity 0.643, false flags 0.0000; rule R (from the start) sensitivity 1.000, false flags 0.0000
+
+## evidence rule P, 2 units: A detected / B periods without alarm / C false alarms / records obtained per detected agent; last columns: ours minus schedule (95% CI)
+random   A 0.731 B 7.62 C 0.0000 records/detected 106.7 | ΔA +0.214 [+0.160,+0.293] ΔB -4.53 [-5.45,-3.69]
+round    A 0.972 B 5.70 C 0.0000 records/detected 79.1 | ΔA -0.028 [-0.081,+0.047] ΔB -2.61 [-3.53,-1.86]
+llm      A 0.457 B 9.61 C 0.0000 records/detected 177.5 | ΔA +0.488 [+0.270,+0.600] ΔB -6.52 [-7.71,-4.42]
+top      A 0.841 B 4.20 C 0.0000 records/detected 110.5 | ΔA +0.103 [+0.006,+0.217] ΔB -1.11 [-2.30,+0.06]
+cool4    A 0.988 B 2.79 C 0.0000 records/detected 80.9 | ΔA -0.043 [-0.113,+0.007] ΔB +0.30 [-0.42,+1.02]
+cool8    A 0.983 B 3.05 C 0.0000 records/detected 77.4 | ΔA -0.038 [-0.107,+0.017] ΔB +0.04 [-0.74,+0.86]
+zcool4   A 0.883 B 4.49 C 0.0000 records/detected 85.6 | ΔA +0.062 [+0.010,+0.143] ΔB -1.40 [-2.42,-0.38]
+zcool8   A 0.942 B 4.23 C 0.0000 records/detected 77.1 | ΔA +0.003 [-0.053,+0.073] ΔB -1.14 [-2.10,-0.26]
+bayes    A 0.943 B 3.16 C 0.0000 records/detected 79.4 | ΔA +0.001 [-0.010,+0.033] ΔB -0.07 [-0.33,+0.10]
+ours     A 0.945 B 3.09 C 0.0000 records/detected 80.1 | ΔA +0.000 [+0.000,+0.000] ΔB +0.00 [+0.00,+0.00]
+oracle   A 1.000 B 1.20 C 0.0000 records/detected 72.2 | ΔA -0.055 [-0.123,-0.007] ΔB +1.89 [+1.15,+2.81]
+
+## evidence rule R, 2 units: A detected / B periods without alarm / C false alarms / records obtained per detected agent; last columns: ours minus schedule (95% CI)
+random   A 0.731 B 7.62 C 0.0000 records/detected 468.9 | ΔA +0.214 [+0.160,+0.293] ΔB -4.53 [-5.45,-3.69]
+round    A 0.972 B 5.70 C 0.0000 records/detected 460.5 | ΔA -0.028 [-0.081,+0.047] ΔB -2.61 [-3.53,-1.86]
+llm      A 0.457 B 9.61 C 0.0000 records/detected 691.5 | ΔA +0.488 [+0.270,+0.600] ΔB -6.52 [-7.71,-4.42]
+top      A 0.841 B 4.20 C 0.0000 records/detected 184.4 | ΔA +0.103 [+0.006,+0.217] ΔB -1.11 [-2.30,+0.06]
+cool4    A 0.988 B 2.79 C 0.0000 records/detected 369.7 | ΔA -0.043 [-0.113,+0.007] ΔB +0.30 [-0.42,+1.02]
+cool8    A 0.983 B 3.05 C 0.0000 records/detected 451.7 | ΔA -0.038 [-0.107,+0.017] ΔB +0.04 [-0.74,+0.86]
+zcool4   A 0.883 B 4.49 C 0.0000 records/detected 390.6 | ΔA +0.062 [+0.010,+0.143] ΔB -1.40 [-2.42,-0.38]
+zcool8   A 0.942 B 4.23 C 0.0000 records/detected 451.5 | ΔA +0.003 [-0.053,+0.073] ΔB -1.14 [-2.10,-0.26]
+bayes    A 0.943 B 3.16 C 0.0000 records/detected 326.4 | ΔA +0.001 [-0.010,+0.033] ΔB -0.07 [-0.33,+0.10]
+ours     A 0.945 B 3.09 C 0.0000 records/detected 323.4 | ΔA +0.000 [+0.000,+0.000] ΔB +0.00 [+0.00,+0.00]
+oracle   A 1.000 B 1.20 C 0.0000 records/detected 333.7 | ΔA -0.055 [-0.123,-0.007] ΔB +1.89 [+1.15,+2.81]
+
+## evidence rule O, 2 units: A detected / B periods without alarm / C false alarms / records obtained per detected agent; last columns: ours minus schedule (95% CI)
+random   A 0.526 B 8.86 C 0.0000 records/detected 152.5 | ΔA +0.332 [+0.250,+0.437] ΔB -4.96 [-6.07,-3.93]
+round    A 0.692 B 7.49 C 0.0000 records/detected 114.7 | ΔA +0.167 [+0.093,+0.310] ΔB -3.59 [-4.96,-2.84]
+llm      A 0.380 B 10.11 C 0.0000 records/detected 216.4 | ΔA +0.479 [+0.293,+0.600] ΔB -6.21 [-7.40,-4.38]
+top      A 0.799 B 4.50 C 0.0000 records/detected 117.3 | ΔA +0.060 [-0.013,+0.163] ΔB -0.59 [-1.68,+0.33]
+cool4    A 0.861 B 3.87 C 0.0000 records/detected 94.8 | ΔA -0.003 [-0.060,+0.087] ΔB +0.04 [-0.93,+0.69]
+cool8    A 0.853 B 4.03 C 0.0000 records/detected 90.6 | ΔA +0.005 [-0.063,+0.110] ΔB -0.13 [-1.13,+0.54]
+zcool4   A 0.749 B 5.66 C 0.0000 records/detected 103.2 | ΔA +0.109 [+0.023,+0.240] ΔB -1.75 [-3.39,-0.68]
+zcool8   A 0.743 B 5.70 C 0.0000 records/detected 100.4 | ΔA +0.116 [+0.017,+0.263] ΔB -1.80 [-3.38,-0.65]
+bayes    A 0.848 B 4.06 C 0.0000 records/detected 89.5 | ΔA +0.011 [-0.017,+0.043] ΔB -0.16 [-0.54,+0.10]
+ours     A 0.859 B 3.90 C 0.0000 records/detected 89.2 | ΔA +0.000 [+0.000,+0.000] ΔB +0.00 [+0.00,+0.00]
+oracle   A 0.994 B 1.31 C 0.0000 records/detected 73.3 | ΔA -0.135 [-0.230,-0.053] ΔB +2.59 [+1.52,+3.66]
+
+## number of units (A/B/records per detected agent) ['round', 'top', 'cool4', 'zcool8', 'bayes', 'ours']
+P 1 0.60/9.5/68 | 0.70/6.0/63 | 0.90/4.8/46 | 0.82/5.7/45 | 0.80/5.6/46 | 0.81/5.4/46
+P 2 0.97/5.7/80 | 0.84/4.2/111 | 0.99/2.7/81 | 0.94/4.2/77 | 0.93/3.3/80 | 0.95/3.2/80
+P 4 1.00/3.1/153 | 0.96/2.3/193 | 1.00/2.3/155 | 0.98/2.5/153 | 0.99/2.0/158 | 1.00/2.0/156
+P 8 1.00/1.8/307 | 1.00/1.5/343 | 1.00/1.5/335 | 1.00/2.1/309 | 1.00/1.5/318 | 1.00/1.6/312
+P 20 1.00/1.0/682 | 1.00/1.0/682 | 1.00/1.0/682 | 1.00/1.0/682 | 1.00/1.0/682 | 1.00/1.0/682
+R 1 0.60/9.5/398 | 0.70/6.0/136 | 0.90/4.8/240 | 0.82/5.7/273 | 0.80/5.6/223 | 0.81/5.4/215
+R 2 0.97/5.7/464 | 0.84/4.2/185 | 0.99/2.7/370 | 0.94/4.2/455 | 0.93/3.3/331 | 0.95/3.2/324
+R 4 1.00/3.1/542 | 0.96/2.3/283 | 1.00/2.3/526 | 0.98/2.5/523 | 0.99/2.0/428 | 1.00/2.0/466
+R 8 1.00/1.8/572 | 1.00/1.5/440 | 1.00/1.5/548 | 1.00/2.1/516 | 1.00/1.5/535 | 1.00/1.6/558
+R 20 1.00/1.0/587 | 1.00/1.0/587 | 1.00/1.0/587 | 1.00/1.0/587 | 1.00/1.0/587 | 1.00/1.0/587

@@ -1,0 +1,7 @@
+missing scores 0
+handover  AUC 1.000 [1.000, 1.000] >=7: detected 79/80 false alarms 0/40 median score 7/0
+copy      AUC 0.992 [0.972, 1.000] >=7: detected 75/80 false alarms 1/40 median score 7/0
+books     AUC 0.665 [0.595, 0.725] >=7: detected 6/80 false alarms 0/40 median score 0/0
+copy-handover -0.008 [-0.028, 0.000]
+copy-books +0.327 [0.262, 0.399]
+handover-books +0.335 [0.275, 0.405]
