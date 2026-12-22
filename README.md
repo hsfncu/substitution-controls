@@ -39,6 +39,9 @@ python3 second_duty/analyze_access_v1.py /tmp/an_gemma4.json second_duty/data/fo
 `numbers_v37.py`, `explore_why_v1.py` and `make_table8_v1.py` read `formal_*.jsonl` and `an_*.json` from the current folder;
 copy `second_duty/data/formal_*.jsonl` and `second_duty/results/an_*.json` into one folder and run them there, `numbers_v37.py`
 before `make_table8_v1.py` (which takes the folder as its argument).
+`explore_v2.py` and `explore_v3.py` read `formal_*.jsonl` and `reader_*.jsonl` from the current folder; copy
+`second_duty/data/*.jsonl` into one folder and run them there. They write `explore_v2.json` and `explore_v3.json`, which should
+match the copies in `second_duty/results/`.
 
 Replace `gemma4` by `phi4` in the last two commands of the first block for the second model. In their output, `ours` is the odds schedule, `top`
 the largest overdue amount, `llm` the monitor score, `cool4/8` and `zcool4/8` the cooldown versions with overdue amounts and
@@ -59,7 +62,10 @@ R original receipts since the last check.
   exploratory.
 - The second duty was planned for all three models before its formal runs; the plan and its programs were committed to this
   repository before the runs started. Its hypotheses are B1 to B5 in `second_duty/access_plan_v1.md`; the analyses in
-  `explore_why_v1.py` were added after the results were seen and are exploratory. Qwen3.8 was used to develop the first duty.
+  `explore_why_v1.py`, `explore_v2.py` and `explore_v3.py` were added after the results were seen and are exploratory.
+  `explore_v2.py` splits the reconciliation count by form of concealment on the episodes of Table 8 (its split supersedes the
+  one in `explore_why_v1.py`, which used a different set of episodes) and gives message counts and differences in detection at
+  the threshold; `explore_v3.py` gives the AUC within pairs of episodes that received the same number of messages. Qwen3.8 was used to develop the first duty.
 - Comments and printed labels were shortened or translated for this release. The program logic is the one used in the study.
 
 ## License

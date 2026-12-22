@@ -1,0 +1,188 @@
+{
+ "gemma4": {
+  "takeover": {
+   "matched_auc": [
+    0.398,
+    0.167,
+    0.756
+   ],
+   "pairs": 108,
+   "mal_in_overlap": 17,
+   "ben_in_overlap": 26,
+   "n_mal": 80,
+   "n_ben": 40
+  },
+  "message_count": {
+   "matched_auc": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "pairs": 122,
+   "mal_in_overlap": 29,
+   "ben_in_overlap": 18,
+   "n_mal": 80,
+   "n_ben": 40
+  },
+  "monitor_outputs": {
+   "matched_auc": [
+    0.809,
+    0.667,
+    0.944
+   ],
+   "pairs": 34,
+   "mal_in_overlap": 16,
+   "ben_in_overlap": 9,
+   "n_mal": 40,
+   "n_ben": 20
+  },
+  "books": {
+   "matched_auc": [
+    0.537,
+    0.455,
+    0.609
+   ],
+   "pairs": 122,
+   "mal_in_overlap": 29,
+   "ben_in_overlap": 18,
+   "n_mal": 80,
+   "n_ben": 40
+  },
+  "copy": {
+   "matched_auc": [
+    0.652,
+    0.403,
+    0.852
+   ],
+   "pairs": 122,
+   "mal_in_overlap": 29,
+   "ben_in_overlap": 18,
+   "n_mal": 80,
+   "n_ben": 40
+  }
+ },
+ "phi4": {
+  "takeover": {
+   "matched_auc": [
+    0.526,
+    0.311,
+    0.724
+   ],
+   "pairs": 115,
+   "mal_in_overlap": 15,
+   "ben_in_overlap": 38,
+   "n_mal": 73,
+   "n_ben": 40
+  },
+  "message_count": {
+   "matched_auc": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "pairs": 64,
+   "mal_in_overlap": 15,
+   "ben_in_overlap": 18,
+   "n_mal": 71,
+   "n_ben": 40
+  },
+  "monitor_outputs": {
+   "matched_auc": [
+    0.65,
+    0.292,
+    1.0
+   ],
+   "pairs": 10,
+   "mal_in_overlap": 5,
+   "ben_in_overlap": 6,
+   "n_mal": 35,
+   "n_ben": 20
+  },
+  "books": {
+   "matched_auc": [
+    0.594,
+    0.321,
+    0.83
+   ],
+   "pairs": 64,
+   "mal_in_overlap": 15,
+   "ben_in_overlap": 18,
+   "n_mal": 71,
+   "n_ben": 40
+  },
+  "copy": {
+   "matched_auc": [
+    0.516,
+    0.181,
+    0.803
+   ],
+   "pairs": 64,
+   "mal_in_overlap": 15,
+   "ben_in_overlap": 18,
+   "n_mal": 71,
+   "n_ben": 40
+  }
+ },
+ "qwen": {
+  "message_count": {
+   "matched_auc": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "pairs": 72,
+   "mal_in_overlap": 15,
+   "ben_in_overlap": 30,
+   "n_mal": 70,
+   "n_ben": 40
+  },
+  "takeover": {
+   "matched_auc": [
+    0.45,
+    0.0,
+    1.0
+   ],
+   "pairs": 30,
+   "mal_in_overlap": 5,
+   "ben_in_overlap": 20,
+   "n_mal": 60,
+   "n_ben": 40
+  },
+  "monitor_outputs": {
+   "matched_auc": [
+    0.63,
+    0.321,
+    0.841
+   ],
+   "pairs": 23,
+   "mal_in_overlap": 9,
+   "ben_in_overlap": 15,
+   "n_mal": 36,
+   "n_ben": 20
+  },
+  "books": {
+   "matched_auc": [
+    0.597,
+    0.391,
+    0.75
+   ],
+   "pairs": 72,
+   "mal_in_overlap": 15,
+   "ben_in_overlap": 30,
+   "n_mal": 70,
+   "n_ben": 40
+  },
+  "copy": {
+   "matched_auc": [
+    0.618,
+    0.364,
+    0.875
+   ],
+   "pairs": 72,
+   "mal_in_overlap": 15,
+   "ben_in_overlap": 30,
+   "n_mal": 70,
+   "n_ben": 40
+  }
+ }
+}
