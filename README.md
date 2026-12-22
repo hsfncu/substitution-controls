@@ -13,6 +13,7 @@ Inputs" by Shyh-Fang Huang, Minghsin University of Science and Technology, Taiwa
 | `data/` | Episode records of the main experiment, 240 per model |
 | `second_reader/` | Second-reader comparison (Table 5): design, program, raw replies, analysis |
 | `schedule/` | Comparison of schedules (Tables 6 and 7): design, program, 270 Gemma 4 and 214 phi-4 episodes, analysis |
+| `second_duty/` | Second duty, access administration (Table 8): analysis plan and correction written before the formal runs, hashes of the frozen programs, programs, 240 episodes and 120 reader records per model for Gemma 4, phi-4 and Qwen3.8, analysis outputs |
 | `results/`, `figures/` | Output of the commands below, and the figures |
 
 ## Reproducing the tables
@@ -29,7 +30,17 @@ python3 schedule/sched_analyze_v3.py results/schedule_gemma4.json schedule/sched
 python3 schedule/sched_analyze_v2.py results/schedule_alarm_gemma4.json schedule/sched_gemma4_C4.jsonl schedule/sched_gemma4_C8.jsonl schedule/sched_gemma4_C12.jsonl
 ```
 
-Replace `gemma4` by `phi4` in the last two commands for the second model. In their output, `ours` is the odds schedule, `top`
+For the second duty (replace `gemma4` by `phi4` or `qwen`):
+
+```
+python3 second_duty/analyze_access_v1.py /tmp/an_gemma4.json second_duty/data/formal_gemma4.jsonl second_duty/data/reader_gemma4.jsonl
+```
+
+`numbers_v37.py`, `explore_why_v1.py` and `make_table8_v1.py` read `formal_*.jsonl` and `an_*.json` from the current folder;
+copy `second_duty/data/formal_*.jsonl` and `second_duty/results/an_*.json` into one folder and run them there, `numbers_v37.py`
+before `make_table8_v1.py` (which takes the folder as its argument).
+
+Replace `gemma4` by `phi4` in the last two commands of the first block for the second model. In their output, `ours` is the odds schedule, `top`
 the largest overdue amount, `llm` the monitor score, `cool4/8` and `zcool4/8` the cooldown versions with overdue amounts and
 standardized counts, and `threshold` the alarm without checks. Rule P is lasting evidence, O evidence that appears once, and
 R original receipts since the last check.
@@ -38,6 +49,7 @@ R original receipts since the last check.
 
 - Main experiment: `RedHatAI/gemma-4-31B-it-FP8-dynamic` (revision d4ab4f57) and `microsoft/phi-4` (revision 2db69c1c, FP8)
 - Schedule comparison: `google/gemma-4-31B-it-qat-w4a16-ct` (revision 52f3f65b) and the same phi-4
+- Second duty: the Gemma 4 and phi-4 checkpoints of the main experiment, and Qwen3.8-27B in an FP8 checkpoint
 
 ## Notes
 
@@ -45,6 +57,9 @@ R original receipts since the last check.
 - The plan also names a second model, gpt-oss-20b. It was run; its records and results are not part of this repository.
 - Phi-4 was added after the Gemma 4 results were known. Its results, and everything in `second_reader/` and `schedule/`, are
   exploratory.
+- The second duty was planned for all three models before its formal runs; the plan and its programs were committed to this
+  repository before the runs started. Its hypotheses are B1 to B5 in `second_duty/access_plan_v1.md`; the analyses in
+  `explore_why_v1.py` were added after the results were seen and are exploratory. Qwen3.8 was used to develop the first duty.
 - Comments and printed labels were shortened or translated for this release. The program logic is the one used in the study.
 
 ## License
