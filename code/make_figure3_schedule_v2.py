@@ -1,4 +1,4 @@
-"""Figure 3: one period of rationed checking (schematic, no data). Usage: python make_figure3_schedule_v1.py outdir"""
+"""Figure 3: one period of rationed checking (schematic, no data). Usage: python make_figure3_schedule_v2.py outdir"""
 import sys, os, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
 plt.rcParams["font.family"] = "DejaVu Sans"
