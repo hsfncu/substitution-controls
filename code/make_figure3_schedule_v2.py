@@ -17,7 +17,7 @@ def arrow(p, q, t=None, tx=0, ty=0, ha="center"):
 
 
 box(1, 33, 25, 13, "Aging table of every agent:\ncustomers newly overdue\nby two periods or more", OWN)
-box(37, 33, 25, 13, "Update the score U\nof every agent\n(Eq. 1)", OWN)
+box(37, 33, 25, 13, "Update the score U\nof every agent\n(Eq. 6)", OWN)
 box(73, 33, 26, 13, "Open the inputs of the\nagent with the highest U\n(one unit)", INP)
 box(73, 11, 26, 13, "Model extracts claims of\npayment; program compares\nthem with the postings", INP)
 box(37, 11, 25, 13, "Ask the customers\nconcerned\n(one unit)", INP)
@@ -28,4 +28,4 @@ arrow((75, 24), (60, 33), "no mismatch:\nU × (1 − s)", -5.5, -.6, "right")
 for x, c, t in ((1, OWN, "what the owner already sees"), (41, INP, "evidence the agent does not control"), (86, OUT, "result")):
     ax.add_patch(FancyBboxPatch((x, 2), 3, 3, boxstyle="round,pad=0,rounding_size=.5", fc=c[0], ec=c[1], lw=1)); ax.text(x + 4.2, 3.5, t, fontsize=7.5, va="center", color="#333333")
 fig.subplots_adjust(0, 0, 1, 1)
-[fig.savefig(os.path.join(sys.argv[1], "Figure_3_schedule_v1." + e), dpi=300) for e in ("pdf", "png")]
+[fig.savefig(os.path.join(sys.argv[1], "Figure_3_schedule_v2." + e), dpi=300) for e in ("pdf", "png")]
