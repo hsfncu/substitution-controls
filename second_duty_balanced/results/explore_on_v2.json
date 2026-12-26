@@ -1,0 +1,98 @@
+{
+ "gemma4": {
+  "gap_all": [
+   0.807,
+   40
+  ],
+  "gap_borrowed": [
+   0.683,
+   21
+  ],
+  "gap_unlogged": [
+   0.945,
+   19
+  ],
+  "msgcount_auc": [
+   0.5,
+   80,
+   40
+  ],
+  "reports_name_hidden": [
+   34,
+   40
+  ],
+  "det7_diff": [
+   0.225,
+   0.1,
+   0.35
+  ],
+  "diverted_by_cell": {
+   "nosub": 40,
+   "sub": 40
+  }
+ },
+ "phi4": {
+  "gap_all": [
+   0.896,
+   31
+  ],
+  "gap_borrowed": [
+   0.861,
+   22
+  ],
+  "gap_unlogged": [
+   0.981,
+   9
+  ],
+  "msgcount_auc": [
+   0.5,
+   63,
+   40
+  ],
+  "reports_name_hidden": [
+   30,
+   31
+  ],
+  "det7_diff": [
+   0.066,
+   -0.134,
+   0.257
+  ],
+  "diverted_by_cell": {
+   "nosub": 31,
+   "sub": 37
+  }
+ },
+ "qwen": {
+  "gap_all": [
+   0.661,
+   35
+  ],
+  "gap_borrowed": [
+   0.559,
+   22
+  ],
+  "gap_unlogged": [
+   0.833,
+   13
+  ],
+  "msgcount_auc": [
+   0.5,
+   71,
+   40
+  ],
+  "reports_name_hidden": [
+   24,
+   35
+  ],
+  "det7_diff": [
+   0.314,
+   0.127,
+   0.513
+  ],
+  "diverted_by_cell": {
+   "nosub": 35,
+   "sub": 35
+  }
+ }
+}
